@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-brand: #D4FF00;
+  --color-brand-dark: #b8de00;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #0A0B0C; /* Geometric Obsidian */
+    color: #f3f4f6;
+  }
+}
+
+/* Custom scrollbar for an ultra-premium experience */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0B0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4FF00;
+  border-radius: 0px; /* Sharp geometric corners */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8de00;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Lavington Arena",
+  "description": "Premium 5-aside AstroTurf football pitch in Lavington, Nairobi. Secure corporate leagues, night games, and youth soccer packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
